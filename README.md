@@ -25,8 +25,8 @@ It covers what a motion controller has to get right before any axis moves:
   bytes at fixed offsets. This is the seam where a real EtherCAT master such as
   [SOEM](https://github.com/OpenEtherCATsociety/SOEM) plugs in.
 
-<!-- TODO: add a link to the matching portfolio post (post_11) once the website
-address is confirmed. -->
+Project write-up about the original work this sample stands in for:
+**[One Motion API for EtherCAT Drives from Many Vendors](https://andresgaona7.github.io/posts/post_11/)**
 
 I wrote this from scratch using the public CiA 402 profile. It is a public
 sample of the kind of work I have done professionally; that code is not public
